@@ -33,8 +33,8 @@ git branch -M main
 git remote add origin https://github.com/bastianpd/<repositorio>.git
 git push -u origin main
 ```
-Depois: **Settings → Pages → Source: Deploy from a branch → Branch `main`, pasta `/docs` → Save**.
-A página fica em `https://bastianpd.github.io/<repositorio>/`.
+**Settings → Pages → Source: Deploy from a branch → Branch `main`, pasta `/docs` → Save**.
+link: `https://bastianpd.github.io/spectral-clustering-proj/`.
 
 ## Notas metodológicas
 - Transdutivo: etiquetas **só** para ARI/AMI; padronização e σ₀ usam apenas X.
